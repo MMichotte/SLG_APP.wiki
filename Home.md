@@ -1,4 +1,4 @@
-# SLG Classic Cars Web-App - description générale
+# Description générale
 
 ## Description du projet 
 

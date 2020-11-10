@@ -1,4 +1,4 @@
-# SLG Classic Cars Web-App - User-Stories
+# User-Stories
 
 ## Avant propos 
 Type  de permission d'un utilisateur :
