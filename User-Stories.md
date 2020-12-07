@@ -12,7 +12,7 @@ Toute référence à un élément (véhicule, client, facture, ...) doit pouvoir
 
 >*exemple :* Dans le détail de la facture, je peux cliquer sur le nom du client, ceci me redirige vers la fiche détaillée du client dans l'onglet "clients". Si je clique sur la flèche `retour` je suis redirigé vers le détail de la facture en question. 
 
-Afin de clarifier les choses, les US [^1] ont été classifiées par onglets.
+Afin de clarifier les choses, les User Stories (US) ont été classifiées par onglets.
 
 
 ## User Stories
@@ -40,7 +40,7 @@ Afin de clarifier les choses, les US [^1] ont été classifiées par onglets.
 
 
 ### Onglet `Clients`
-* En tant qu'utulisateur j'aimerais pouvoir consulter une liste des clients enregistrés sous forme d'un tableau afin d'avoir un résumé des informations de chaque client.
+* En tant qu'utilisateur j'aimerais pouvoir consulter une liste des clients enregistrés sous forme d'un tableau afin d'avoir un résumé des informations de chaque client.
 
 * En tant qu'utilisateur j'aimerais pouvoir ajouter un nouveau client et encoder les informations ci-dessous afin de pouvoir créer une fiche-client de celui-ci.
 informations à encoder :
@@ -185,7 +185,4 @@ Pour chaque ligne, les éléments suivant doivent apparaître:
 ### Onglet `Fiches de travail`
 ### Onglet `Commandes`
 ### Onglet `Notes de crédit`
-
-
-
-[^1]: User Stories
+### Onglet `Facture` ❓
