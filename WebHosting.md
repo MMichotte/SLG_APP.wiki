@@ -120,6 +120,9 @@ Fonctionne sur base du principe `Pay-as-you-go`.
 #### 💰 Prix
 Fonctionne sur base du principe `Pay-as-you-go`.
 
+https://azure.microsoft.com/en-gb/pricing/details/app-service/linux/
+https://azure.microsoft.com/en-gb/pricing/details/sql-database/single/
+
 #### Conclusion 
 
 ## Choix retenu 
