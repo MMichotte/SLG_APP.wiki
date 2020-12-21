@@ -1,12 +1,11 @@
 # Etudes des marchés
 
 ## Prélude
-Il existe de nos jours une multitude de solutions afin d'héberger une application web. Toutes les solutions offrent divers avantages et inconvénients, aussi bien d'un point de vue technologique que financier. Afin de ne pas s'encombrer avec une quantité importante de possibilités, j'ai sélectionné 4 options qui me paraissent les plus adéquates :
+Il existe de nos jours une multitude de solutions afin d'héberger une application web. Toutes les solutions offrent divers avantages et inconvénients, aussi bien d'un point de vue technologique que financier. Afin de ne pas s'encombrer avec une quantité importante de possibilités, j'ai sélectionné 3 options qui me paraissent les plus adéquates :
 
 - Serveur local
 - [Heroku](https://www.heroku.com/home)
 - [Microsoft Azure](azure.microsoft.com)
-- [Amazon Web Services (AWS)](https://aws.amazon.com)
   
 Dans le cadre de ce projet, il est important de préciser les points suivant :
 - le client n'a **pas d'informaticien** à temps pleins
@@ -108,22 +107,10 @@ En plus du coût du plan n°2, il est bon de prendre une petite marge de sécuri
 #### 💰 Prix
 Fonctionne sur base du principe `Pay-as-you-go`.
 
-#### Conclusion 
-
-### Amazon Web Services (AWS)
-#### Description 
-
-#### ✅ Avantages
-
-#### ❌ Inconvéniants
-
-#### 💰 Prix
-Fonctionne sur base du principe `Pay-as-you-go`.
-
 https://azure.microsoft.com/en-gb/pricing/details/app-service/linux/
 https://azure.microsoft.com/en-gb/pricing/details/sql-database/single/
 
 #### Conclusion 
 
 ## Choix retenu 
-Après discussion avec le client, le solution retenue est ....
+Après discussion avec le client, le solution retenue est `Heroku` car celui-ci permet une meilleur maîtrise des coût et offre une option entièrement gratuite très attrayante. 
