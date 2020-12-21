@@ -1,6 +1,6 @@
 # Ebergement de l'application
 
-## Prélude
+## Avant-propos
 Il existe de nos jours une multitude de solutions afin d'héberger une application web. Toutes les solutions offrent divers avantages et inconvénients, aussi bien d'un point de vue technologique que financier. Afin de ne pas s'encombrer avec une quantité importante de possibilités, j'ai sélectionné 3 options qui me paraissent les plus adéquates :
 
 - Serveur local
@@ -46,6 +46,8 @@ L'infrastructure physique déjà existante et l'utilisation de software gratuit 
 
 #### Conclusion 
 Au vu des nombreux désavantages, je pense que cette solution, bien que peu coûteuse, ne soit pas envisageable. 
+
+---
 
 ### Heroku 
 #### Description 
@@ -96,6 +98,8 @@ En conclusion, je pense qu'il est possible de partir dans un premier temps sur l
 En plus du coût du plan n°2, il est bon de prendre une petite marge de sécurité afin de ne pas être surpris lors d'éventuels coûts supplémentaires tel qu'un nom de domaine, un autre certificat SSL,... 
 
 **Coût estimé en production: `10 €/mois`**
+
+---
 
 ### Microsoft Azure 
 #### Description 

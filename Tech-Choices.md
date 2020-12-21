@@ -1,24 +1,24 @@
 # Choix des Technologies
 
 ## Backend
-NodeJs 
-Express
+- NodeJs 
+- Express
 
 ## Frontend
-Angular
+- Angular
 
 ## DB
-PostgreSql
+- PostgreSql
 
 ## Tests
-Chai
-Mocha
+- Chai
+- Mocha
 
 ## Linter
-EsLint
+- EsLint
 
 ## API-doc
-Insomnia
+- Insomnia
 
 ## Schemas
-draw.io
+- draw.io
