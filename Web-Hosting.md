@@ -80,25 +80,25 @@ En fonction des besoins du client, j'ai sélectionné 4 plans tarifaire:
     Cette solution me semble plus que suffisante durant le développement de l'application et pourquoi pas durant les premièrs mois ou premières années d'utilisation. 
     ❗️ Attention, la DB gratuite est limitée à 10K lignes...
 
-    ![heroku_pricing_free](img/Heroku_free.png)
+    ![heroku_pricing_free](img/heroku/Heroku_free.png)
     Pour consulter les détail de ce plan, cliquez [ici](https://www.heroku.com/pricing/estimates/80f7a96a5c962ed6c8ff33bba51b03895cecc0c6ac6d890612bda22105a0bfdc).
     >
 1. **Hobby - Basic**
     > Ce plan tarifaire est identique au précédent sauf que la DB peut accueillir 10M de lignes. 
 
-    ![heroku_pricing_free](img/Heroku_basic.png)
+    ![heroku_pricing_free](img/heroku/Heroku_basic.png)
     Pour consulter les détail de ce plan, cliquez [ici](https://www.heroku.com/pricing/estimates/80f7a96a5c962ed6c8ff33bba51b03895cecc0c6ac6d890612bda22105a0bfdc).
     >
 2. **Hobby Avancé**
     > Ce plan tarifaire est à peu de choses prêt équivalent au plan gratuit. Il permet néanmoins de supprimer complètements les cold-starts. Il offre également un les métriques du site pour les dernières 24h.
 
-    ![heroku_pricing_hobby](img/Heroku_hobby.png)
+    ![heroku_pricing_hobby](img/heroku/Heroku_hobby.png)
     Pour consulter les détail de ce plan, cliquez [ici](https://www.heroku.com/pricing/estimates/79d7c0dde0c9581c6d9e904dfc83b475ea27a04bc6d15a2044e9e9808a8b2279).
     >
 3. **Production**
     > Cet plan offre tout ce que les plans précédents offraient mais augmente considérablement les capacité de gestion de traffic, augmente la taille maximale de la base de données, offre des métriques détaillées aussi bien pour la base de données que pour le site-web, permet des roll-backs sur une période de 7 jours.
 
-    ![heroku_pricing_production](img/Heroku_prod.png)
+    ![heroku_pricing_production](img/heroku/Heroku_prod.png)
     Pour consulter les détail de ce plan, cliquez [ici](https://www.heroku.com/pricing/estimates/e2ef73be146baeb33b666fb7b01e9bb01c74210891294008f4e5237d3d5ccdb9).
     >
 
