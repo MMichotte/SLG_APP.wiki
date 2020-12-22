@@ -1,11 +1,11 @@
 ## Clients (CL)
 
-### (CL01) Onlget Clients
+### (CL01) Onglet Clients
 > En tant qu'utilisateur j'aimerais avoir un onglet `Clients` afin de pouvoir y gérer tout ce qui concerne mes données clients. 
 
 ---
 
-### (CL02) Consuler liste clients
+### (CL02) Consulter liste clients
 > En tant qu'utilisateur j'aimerais pouvoir consulter une liste des clients enregistrés sous forme d'un tableau afin d'avoir un résumé des informations de chaque client.
 
 ---

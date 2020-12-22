@@ -37,7 +37,17 @@ Chaque US est identifiable par un code tel que `AA00` avec `AA`le code de la fam
 
 ## User Stories Triées par priorité
 > Les US marquée ont été implémentée. 
-1. [ ] G01
-2. [ ] FA02
-3. [ ] FA03
-4. [ ] FA04
+1. [ ] G01 - Connexion utilisateur
+2. [ ] FA01 - Onglet Factures
+3. [ ] FA02 - Consulter les factures 
+4. [ ] FA04 - Télécharger la facture en pdf
+5. [ ] CL01 - Onglet Clients
+6. [ ] CL02 - Consulter liste clients
+7. [ ] CL03 - Ajout nouveau client
+8.  [ ] VE01 - Onglet Véhicules
+9.  [ ] VE02 - Consulter tous les véhicules
+10. [ ] VE03 - Ajouter nouveau véhicule
+11. [ ] ST01 - Onglet Stock
+12. [ ] ST02 - Consulter le stock
+13. [ ] ST03 - Ajouter nouvel article dans le stock
+14. [ ] //TODO -> fiches de travailles 
