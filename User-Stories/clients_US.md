@@ -1,4 +1,4 @@
-## `Clients` (CL)
+## Clients (CL)
 
 ### (CL01) Onlget Clients
 > En tant qu'utilisateur j'aimerais avoir un onglet `Clients` afin de pouvoir y gérer tout ce qui concerne mes données clients. 

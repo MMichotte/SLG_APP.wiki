@@ -1,4 +1,4 @@
-## `Véhicules` (VE)
+## Véhicules (VE)
 
 ### (VE01) Onglet Vehicules
 > En tant qu'utilisateur j'aimerais avoir un onglet `Véhicules` afin de pouvoir y gérer tout ce qui concerne les donées propres aux véhicules enregistrés. 

@@ -1,4 +1,4 @@
-## `Fournisseurs` (FO)
+## Fournisseurs (FO)
 
 ### (FO01) Onglet Fournisseurs
 > En tant qu'utilisateur j'aimerais avoir un onglet `Fournisseurs` afin de pouvoir y gérer tout ce qui concerne mes données fournisseurs. 

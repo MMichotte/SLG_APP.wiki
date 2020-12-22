@@ -1,4 +1,4 @@
-## `Factures` (FA)
+## Factures (FA)
 
 ### (FA01) Onglet Factures
 > En tant qu'utilisateur j'aimerais avoir un onglet `Factures` afin de pouvoir y gérer tout ce qui concerne les factures.

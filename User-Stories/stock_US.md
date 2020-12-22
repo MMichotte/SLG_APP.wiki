@@ -1,4 +1,4 @@
-## `Stock` (ST)
+## Stock (ST)
 
 ### (ST01) Onglet Stock
 > En tant qu'utilisateur j'aimerais avoir un onglet `Stock` afin de pouvoir y gérer tout ce qui concerne mes articles.
