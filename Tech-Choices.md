@@ -18,7 +18,7 @@
 - EsLint
 
 ## API-doc
-- Insomnia
+- OpenApi (Swagger)
 
 ## Schemas
 - draw.io
