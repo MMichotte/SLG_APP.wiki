@@ -41,6 +41,9 @@ Le choix de la base de données a été motivé par quatre critères :
 ## Tests
 ![Tests](img/tech/Chai_Mocha.png)
 
+Afin de tester l'application, j'utilise le framework `Mocha` en combinaison avec `Chai`.
+Mocha permet d'exécuter les tests et renvoie un log du résultat. Chai quant à lui permet de structurer mes fichiers de tests.  
+
 ## Linter
 ![Linter](img/tech/ESLint.png)
 
