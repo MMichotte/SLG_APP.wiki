@@ -22,5 +22,18 @@ Chaque US est identifiable par un code tel que `AA00` avec `AA`le code de la fam
 ## User Stories
 
 <ul>
-    <li><a href="./User_Stories/general">Général</a></li>
+    <li><a href="general_US">Général (G)</a></li>
+    <li><a href="vehicules_US">Véhciules (VE)</a></li>
+    <li><a href="clients_US">Client (CL)</a></li>
+    <li><a href="stock_US">Stock (ST)</a></li>
+    <li><a href="main-oeuvres_US">Main d'oeuvres (MO)</a></li>
+    <li><a href="fiches-travail_US">Fiches de travail (FT)</a></li>
+    <li><a href="factures_US">Factures (FA)</a></li>
+    <li><a href="fournisseur_US">Fournisseurs (FO)</a></li>
+    <li><a href="commandes_US">Commandes (CO)</a></li>
+    <li><a href="devis_US">Devis (DE)</a></li>
+    <li><a href="note-credit_US">Notes de crédits (NC)</a></li>
 </ul>
+
+## User Stories Triées par priorité
+1. G01
