@@ -5,5 +5,7 @@
 
 2. Une facture doit être identifiable par un numéro au format `yyyyXXXX` avec `yyyy`l'année d'émission de la facture et `XXXX` un numéro auto-incrémenté. 
 
-3. Un article n'est pas lié à un seul fournisseur.
+3. une facture émise doit être figée. Même si la voiture et/ou le client concerné n'existe plus! 
+
+4. Un article n'est pas lié à un seul fournisseur.
 
