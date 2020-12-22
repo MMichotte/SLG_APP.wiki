@@ -1,10 +1,14 @@
 ## `Clients` (CL)
 
-### (CL01) Onlget clients
+### (CL01) Onlget Clients
 > En tant qu'utilisateur j'aimerais avoir un onglet `Clients` afin de pouvoir y gérer tout ce qui concerne mes données clients. 
-  
+
+---
+
 ### (CL02) Consuler liste clients
 > En tant qu'utilisateur j'aimerais pouvoir consulter une liste des clients enregistrés sous forme d'un tableau afin d'avoir un résumé des informations de chaque client.
+
+---
 
 ### (CL03) Ajout nouveau client
 > En tant qu'utilisateur j'aimerais pouvoir ajouter un nouveau client et encoder les informations ci-dessous afin de pouvoir créer une fiche-client de celui-ci.
@@ -20,8 +24,12 @@ informations à encoder :
   - Tel Fixe
   - Tel Portable 
 
+---
+
 ### (CL04) Consulter/modifier détail d'un client
 > En tant qu'utilisateur j'aimerais pouvoir double-cliquer sur un client afin de pouvoir consulter et modifier toutes ses informations.
+
+---
 
 ### (CL05) Consulter les factures du client
 > En tant qu'utilisateur j'aimerais pouvoir consulter une synthèse des factures émises à l'attention de ce client. 
@@ -33,6 +41,8 @@ informations à encoder :
   - montant TTC 
   - Règlement
 
+---
+
 ### (CL06) Consulter véhicules du client
 > En tant qu'utilisateur j'aimerais pouvoir consulter une synthèse des véhicules qui appartiennes au client :
 
@@ -40,6 +50,8 @@ informations à encoder :
   - n° d'immatriculation
   - marque 
   - modèle
+
+---
 
 ### (CL07) Consulter fiches de travail ouverte du client
 > En tant qu'utilisateur j'aimerais pouvoir consulter une synthèse des fiches de travail ouverte qui appartiennes au client :
@@ -49,6 +61,8 @@ informations à encoder :
   - date de création
   - véhicule
 
+---
+
 ### (CL08) Consulter Devis du client
 > En tant qu'utilisateur j'aimerais pouvoir consulter une synthèse des devis qui appartiennes au client :
 
@@ -57,8 +71,14 @@ informations à encoder :
   - date de création
   - véhicule
 
+---
+
 ### (CL09) Rechercher un client 
 > En tant qu'utilisateur j'aimerais pouvoir rechercher un client sur base de critères tel que le nom, le prénom, la société, n° de TVA et l'adresse email afin de pouvoir retrouver plus facilement un client en particulier.
+
+---
   
 ### (CL10) Supprimer un client
 > En tant qu'utilisateur j'aimerais pouvoir supprimer un client de manière définitive afin de ne pas encombrer la liste des clients avec des clients dont je n'ai plus besoin de garder une trâce.
+
+---
