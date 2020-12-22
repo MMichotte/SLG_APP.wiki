@@ -1,22 +1,22 @@
 # Choix des Technologies
 
 ## Backend
-<p style="text-align:center; height:150px;"><img src="img/tech/NodeJs_Express.png" alt="backend"></p>
+![backend](img/tech/NodeJs_Express.png)
 
 ## Frontend
-<p style="text-align:center; height:150px;"><img src="img/tech/Angular.png" alt="frontend"></p>
+![frontend](img/tech/Angular.png)
 
 ## Base de données 
-<p style="text-align:center; height:150px;"><img src="img/tech/PostgreSql.png" alt="DB"></p>
+![DataBase](img/tech/PostgreSql.png)
 
 ## Tests
-<p style="text-align:center; height:120px;"><img src="img/tech/Chai_Mocha.png" alt="Tests"></p>
+![Tests](img/tech/Chai_Mocha.png)
 
 ## Linter
-<p style="text-align:center; height:150px;"><img src="img/tech/ESLint.png" alt="Linter"></p>
+![Linter](img/tech/ESLint.png)
 
 ## API-doc
-<p style="text-align:center; height:170px;"><img src="img/tech/OpenApi.png" alt="API-doc"></p>
+![API-doc](img/tech/OpenApi.png)
 
 ## Schémas
-<p style="text-align:center; height:80px;"><img src="img/tech/DrawIo.png" alt="Draw.io"></p>
+![draw.io](img/tech/DrawIo.png)
