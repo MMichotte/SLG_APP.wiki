@@ -13,6 +13,7 @@ Quant au choix du framework, bien qu'il en existe plusieurs et dans différents 
 
 ## Frontend
 ![frontend](img/tech/Angular.png)
+
 - Framework : `Angular` avec comme languages :
   - `TypeScript`
   - `HTML`
@@ -23,6 +24,7 @@ Le choix du framework s'est fait sur base de mon expérience personnelle. En eff
 
 ## Base de données 
 ![DataBase](img/tech/PostgreSql.png)
+
 Le choix de la base de données a été motivé par quatre critères :
 1. **SQL** 
     Après analyse des besoins du client, il ressort clairement un grand nombre de relations entre les différentes données.  Une base de données SQL est donc primordiale pour la bonne organisation du système d'information. 
@@ -42,14 +44,18 @@ Le choix de la base de données a été motivé par quatre critères :
 ## Linter
 ![Linter](img/tech/ESLint.png)
 
-[link](https://eslint.org)
+Il est "facile" d'écrire du code mais beaucoup plus compliqué de le rendre cohérent, lisible et portable. Afin de palier à ces problèmes un linter est indispensable. Étant donnée que je travaille principalement avec du `JS`et du `TS`, j'ai opté pour [ESLint](https://eslint.org). Ce linter est 100% configurable pour chaque projet et me permet de garantir, dans l'éventualité où dans le future un autre développeur venait à contribuer au projet, la cohérence de nommage des variables, la configuration de l'IDE et bien d'autre choses. Pour ce qui est du `HTML` et `SCSS` un linter est inclus dans le framework Angular. 
 
 ## API-doc
 ![API-doc](img/tech/OpenApi.png)
 
-[link](https://marketplace.visualstudio.com/items?itemName=42Crunch.vscode-openapi)
+Une API sans documentation est pratiquement inutilisable. Il existe un grand nombre d'e technologies pour écrire de la documentation API. Néanmoins, afin de centraliser un maximum d'éléments, j'ai décidé d'utiliser un extension de mon IDE (VsCode) utilisant `Swagger` et `OpenApi` permettant décrire, de structurer et de visualiser la documentation. 
 
-## Schémas
-![draw.io](img/tech/DrawIo.png)
+Extension utilisée : [OpenAPI (Swagger) Editor](https://marketplace.visualstudio.com/items?itemName=42Crunch.vscode-openapi)
 
-[link](https://app.diagrams.net)
+## Schémas / Design
+![draw.io](img/tech/Shema_Design.png)
+
+Pour tout ce qui est schéma de base de données, création de logo ou maquette de fonctionnalités j'utilise :
+- [draw.io](https://app.diagrams.net) : création de schémas structurés
+- [Figma](https://www.figma.com/files/recent) : design et autre  
