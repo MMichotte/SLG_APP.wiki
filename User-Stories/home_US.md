@@ -36,5 +36,8 @@ Chaque US est identifiable par un code tel que `AA00` avec `AA`le code de la fam
 </ul>
 
 ## User Stories Triées par priorité
+> Les US marquée ont été implémentée. 
 1. [ ] G01
 2. [ ] FA02
+3. [ ] FA03
+4. [ ] FA04
