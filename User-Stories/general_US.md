@@ -5,7 +5,7 @@
 
 #### <u>📌 Préconditions :</u>
 - **Technique :**
-  - table `User`
+  - table `User` doit exister
 - **Logique :**
   - l'utilisateur doit exister (avoir été créé au préalable)
 
