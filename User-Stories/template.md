@@ -1,17 +1,17 @@
 
-#### (AA00) Nom de la US
+### (AA00) Nom de la US
 > En tant que .... j'aimerais ... afin de .... 
 
-📌 **Préconditions :**
+#### <u>📌 Préconditions :</u>
 - **Technique :**
   - /
 - **Logique :**
   - /
 
-📋 **Détail :**
+#### <u>📋 Détail :</u>
 /
 
-🔍 **Critères de validation :**
+#### <u>🔍 Critères de validation :</u>
 - **Technique :**
   - /
 - **Logique :**

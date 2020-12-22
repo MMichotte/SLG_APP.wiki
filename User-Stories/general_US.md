@@ -3,13 +3,13 @@
 ### (G01) Connexion utilisateur
 > En tant que personne non-connectée j'aimerais pouvoir me connecter afin d'avoir accès au fonctionnalités de la web-app. 
 
-#### 📌 Préconditions :
+#### <u>📌 Préconditions :</u>
 - **Technique :**
   - table `User`
 - **Logique :**
   - l'utilisateur doit exister (avoir été créé au préalable)
 
-#### 📋 Détail :
+#### <u>📋 Détail :</u>
 Quand la personne navigue vers l'URL du site-web, il arrive sur une page de login contenant un formulaire avec les champs suivant :
 - Username: `texte` 
 - Password: `texte` 
