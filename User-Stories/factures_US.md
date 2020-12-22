@@ -30,8 +30,8 @@ En attendant la réponse du serveur, la page est chargée avec :
 
 S'il existe plus de 25 factures, des petites flèches en dessous du tableau permettent de charger les 25 factures suivantes et ensuite remplacer les lignes du tableau existant par les nouvelles factures. 
 Un compteur se trouvant à gauche des deux flêches permet de savoir la plage de factures actuellement affichée. 
-> exemple: 
-> ![table navigation](img/mocks/Table_nav.png)
+**exemple :**
+![table navigation](img/mocks/Table_nav.png)
 
 #### <u>🔍 Critères de validation :</u>
 - Un utilisateur peut consulter une table reprenant toutes les factures, chaque ligne de la table correspond à une facture.
