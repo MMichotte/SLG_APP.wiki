@@ -12,9 +12,8 @@
 /
 
 #### <u>🔍 Critères de validation :</u>
-- **Technique :**
+  
   - /
-- **Logique :**
   - /
 
 ---
