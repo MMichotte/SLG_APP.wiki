@@ -3,18 +3,18 @@
     <li><a href="Business-Rules">Business-Rules</a></li>
     <li> User-Stories
         <ul>
-            <li><a href="home_US">Home</a></li>
-            <li><a href="general_US">Général (G)</a></li>
-            <li><a href="vehicules_US">Véhciules (VE)</a></li>
-            <li><a href="clients_US">Client (CL)</a></li>
-            <li><a href="stock_US">Stock (ST)</a></li>
-            <li><a href="main-oeuvres_US">Main d'oeuvres (MO)</a></li>
-            <li><a href="fiches-travail_US">Fiches de travail (FT)</a></li>
-            <li><a href="factures_US">Factures (FA)</a></li>
-            <li><a href="fournisseur_US">Fournisseurs (FO)</a></li>
-            <li><a href="commandes_US">Commandes (CO)</a></li>
-            <li><a href="devis_US">Devis (DE)</a></li>
-            <li><a href="note-credit_US">Notes de crédits (NC)</a></li>
+            <li><a href="US_0_home">Home</a></li>
+            <li><a href="US_1_general">Général (G)</a></li>
+            <li><a href="US_2_vehicules">Véhciules (VE)</a></li>
+            <li><a href="US_3_clients">Client (CL)</a></li>
+            <li><a href="US_4_stock">Stock (ST)</a></li>
+            <li><a href="US_5_main-oeuvres">Main d'oeuvres (MO)</a></li>
+            <li><a href="US_6_fiches-travail">Fiches de travail (FT)</a></li>
+            <li><a href="US_7_factures">Factures (FA)</a></li>
+            <li><a href="US_8_fournisseur">Fournisseurs (FO)</a></li>
+            <li><a href="US_9_commandes">Commandes (CO)</a></li>
+            <li><a href="US_10_devis">Devis (DE)</a></li>
+            <li><a href="US_11_note-credit">Notes de crédits (NC)</a></li>
         </ul>
     </li>
     <li><a href="Tech-Choices">Tech-Choices</a></li>
