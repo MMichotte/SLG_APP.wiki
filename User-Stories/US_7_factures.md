@@ -16,11 +16,14 @@
 
 #### <u>📋 Détail :</u>
 Quand l'utilisateur clique sur l'onglet `factures` de la barre des menus, une requête `GET` est envoyée à l'API afin de récupérer les 25 dernières factures: 
+
 ```json
 method  : GET
 url     : /api/invoice/0-25
 ```
+
 En attendant la réponse du serveur, la page est chargée avec :
+
 - la structure du tableau (les headers)
 - un spinner à la place des données 
 
@@ -36,6 +39,7 @@ Un compteur se trouvant à gauche des deux flêches permet de savoir la plage de
 ![table navigation](img/mocks/Table_nav.png)
 
 #### <u>🔍 Critères de validation :</u>
+
 - Un utilisateur peut consulter une table reprenant toutes les factures, chaque ligne de la table correspond à une facture.
 - Si aucune facture n'existe, l'utilisateur voit un message indiquant qu'aucune facture n'a été trouvée et ce à la place du contenu de la table.
   

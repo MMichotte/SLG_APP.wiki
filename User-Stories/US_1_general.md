@@ -11,11 +11,13 @@
 
 #### <u>📋 Détail :</u>
 Quand la personne navigue vers l'URL du site-web, il arrive sur une page de login contenant un formulaire avec les champs suivant :
+
 - Username: `texte` 
 - Password: `texte` 
 - Login : `bouton`
 
 Lorsqu'il clique sur le bouton *Login* une requête `POST` est envoyé à l'API afin de tenter d'authentifier l'utilisateur :
+
 ```json
 method  : POST
 url     : /api/login
@@ -29,12 +31,14 @@ body    :
 ✅ Si l'utilisateur existe et que le mot de passe est correcte, un token JWT doit être renvoyé et l'utilisateur est re-dirigé vers sont dashboard. 
 
 ❌ Si la requête échoue: 
+
 - les deux champs texte tremble brièvement
 - la bordure des champs texte est rouge
 - le champ *Password* est vidé
 - un message d'erreur est affiché en dessous du champ *Password* indiquant l'erreur de connexion.
 
 #### <u>🔍 Critères de validation :</u>
+
   - Une personne ayant entré un mauvais *Username* et/ou mauvais *Password* ne sait pas se connecter
   - Une personne ayant entré un *Username* et un *Password* correcte est connecté et est redirigé vers son dashboard. 
 
