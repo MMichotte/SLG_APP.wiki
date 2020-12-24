@@ -49,17 +49,20 @@ Bien évidemment, afin de répondre à ses besoins, une série d'US intermédiai
 2. [ ] ST01 - Onglet Stock
 3. [ ] ST02 - Consulter le stock
 4. [ ] ST03 - Ajouter nouvel article dans le stock
-5. [ ] //TODO -> main d'oeuvre (onglet, consulter, ajouter)
-6. [ ] CL01 - Onglet Clients
-7. [ ] CL02 - Consulter liste clients
-8. [ ] CL03 - Ajout nouveau client
-9. [ ] VE01 - Onglet Véhicules
-10. [ ] VE02 - Consulter tous les véhicules
-11. [ ] VE03 - Ajouter nouveau véhicule
-12. [ ] //TODO -> fiches de travailles (onglet, consulter, ajouter, modifier, gen devis, gen facture)
-13. [ ] FA01 - Onglet Factures
-14. [ ] FA02 - Consulter les factures
-15. [ ] FA03 - Consulter le détail d'une facture 
-16. [ ] FA04 - Télécharger la facture en pdf
-18. [ ] //TODO -> fournisseur (onglet, consulter, ajouter)
-17. [ ] //TODO -> commandes (...)
+5. [ ] MO01 - Onglet Main d'oeuvres
+6. [ ] MO02 - Consulter la liste des main d'oeuvres
+7. [ ] MO03 - Ajouter un nouveau tarif de main d'oeuvre
+8. [ ] CL01 - Onglet Clients
+9. [ ] CL02 - Consulter liste clients
+10. [ ] CL03 - Ajout nouveau client
+11. [ ] VE01 - Onglet Véhicules
+12. [ ] VE02 - Consulter tous les véhicules
+13. [ ] VE03 - Ajouter nouveau véhicule
+14. [ ] FT01 - Onglet Fiches de travail
+15. [ ] 🔸 //TODO -> fiches de travailles (consulter, ajouter, detail/modifier, gen devis, gen facture)
+16. [ ] FA01 - Onglet Factures
+17. [ ] FA02 - Consulter les factures
+18. [ ] FA03 - Consulter le détail d'une facture 
+19. [ ] FA04 - Télécharger la facture en pdf
+20. [ ] 🔸 //TODO -> fournisseur (onglet, consulter, ajouter)
+21. [ ] 🔸 //TODO -> commandes (...)
