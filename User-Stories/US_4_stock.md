@@ -16,7 +16,7 @@
 informations à encoder :
   - référence article
   - désignation 
-  - prix d'achat (HT)
+  - dernier prix d'achat (HT)
   - prix vente (HT)
   - prix vente (TTC)
   - marge 

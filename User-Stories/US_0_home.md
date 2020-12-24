@@ -17,7 +17,14 @@ Type de permission d'un utilisateur :
 Le mot 'utilisateur' fait référence à un utilisateur connecté (peu importe sa permission).
 
 Afin de clarifier les choses, les User Stories (US) ont été classifiées par famille.
-Chaque US est identifiable par un code tel que `AA00` avec `AA`le code de la famille et `00` un numéro. Une liste des US triées par ordre d'importance est disponible à la fin de ce document.
+Chaque US est identifiable par un code tel que `AA00` avec `AA`le code de la famille et `00` un numéro. 
+
+Le client souhaite que les grandes fonctionnalités suivantes soient implémentées en priorité :
+1. Pouvoir créer/modifier des fiches de travail
+2. Pouvoir générer des factures
+3. Pouvoir passer des commandes 
+
+Bien évidemment, afin de répondre à ses besoins, une série d'US intermédiaires devront être implémentées. Dès lors, une liste des US triées par ordre d'importance est disponible à la fin de ce document.
 
 ## User Stories
 
@@ -35,20 +42,24 @@ Chaque US est identifiable par un code tel que `AA00` avec `AA`le code de la fam
     <li><a href="US_11_note-credit">Notes de crédits (NC)</a></li>
 </ul>
 
+
 ## User Stories Triées par priorité
-> Les US marquée ont été implémentée. 
+> Les US marquée d'un ✔️ ont été implémentée. 
 1. [ ] G01 - Connexion utilisateur
-2. [ ] FA01 - Onglet Factures
-3. [ ] FA02 - Consulter les factures
-4. [ ] FA03 - Consulter le détail d'une facture 
-5. [ ] FA04 - Télécharger la facture en pdf
+2. [ ] ST01 - Onglet Stock
+3. [ ] ST02 - Consulter le stock
+4. [ ] ST03 - Ajouter nouvel article dans le stock
+5. [ ] //TODO -> main d'oeuvre (onglet, consulter, ajouter)
 6. [ ] CL01 - Onglet Clients
 7. [ ] CL02 - Consulter liste clients
 8. [ ] CL03 - Ajout nouveau client
-9.  [ ] VE01 - Onglet Véhicules
+9. [ ] VE01 - Onglet Véhicules
 10. [ ] VE02 - Consulter tous les véhicules
 11. [ ] VE03 - Ajouter nouveau véhicule
-12. [ ] ST01 - Onglet Stock
-13. [ ] ST02 - Consulter le stock
-14. [ ] ST03 - Ajouter nouvel article dans le stock
-15. [ ] //TODO -> fiches de travailles 
+12. [ ] //TODO -> fiches de travailles (onglet, consulter, ajouter, modifier, gen devis, gen facture)
+13. [ ] FA01 - Onglet Factures
+14. [ ] FA02 - Consulter les factures
+15. [ ] FA03 - Consulter le détail d'une facture 
+16. [ ] FA04 - Télécharger la facture en pdf
+18. [ ] //TODO -> fournisseur (onglet, consulter, ajouter)
+17. [ ] //TODO -> commandes (...)
