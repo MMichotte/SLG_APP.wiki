@@ -10,7 +10,9 @@
 
 #### <u>📌 Préconditions :</u>
 - **Technique :**
+  <!-- SCHECK : 📌  Préconditions technique -->
   - table `Facture` doit exister
+  <!-- ECHECK -->
 - **Logique :**
   - /
 
@@ -39,10 +41,11 @@ Un compteur se trouvant à gauche des deux flêches permet de savoir la plage de
 ![table navigation](img/mocks/Table_nav.png)
 
 #### <u>🔍 Critères de validation :</u>
-
+<!-- SCHECK : 🔍  Critères de validation -->
 - Un utilisateur peut consulter une table reprenant toutes les factures, chaque ligne de la table correspond à une facture.
 - Si aucune facture n'existe, l'utilisateur voit un message indiquant qu'aucune facture n'a été trouvée et ce à la place du contenu de la table.
-  
+<!-- ECHECK -->
+
 ---
 
 ### (FA03) Consulter le détail d'une facture
