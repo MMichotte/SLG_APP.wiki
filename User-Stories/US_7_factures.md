@@ -1,18 +1,27 @@
 ## Factures (FA)
 
+<!--us-->
+<!--title-->
 ### (FA01) Onglet Factures
+<!--/title-->
+<!--description-->
 > En tant qu'utilisateur j'aimerais avoir un onglet `Factures` afin de pouvoir y gérer tout ce qui concerne les factures.
 
+<!--/description-->
+<!--/us-->
 ---
-
+<!--us-->
+<!--title-->
 ### (FA02) Consulter les factures 
+<!--/title-->
+<!--description-->
 > En tant qu'utilisateur j'aimerais pouvoir consulter une liste des factures sous forme d'un tableau afin d'avoir un résumé des informations de chaque facture. 
 
 #### <u>📌 Préconditions :</u>
 - **Technique :**
-  <!-- SCHECK : 📌  Préconditions technique -->
+  <!--checklist: "📌 Préconditions technique"-->
   - table `Facture` doit exister
-  <!-- ECHECK -->
+  <!--/checklist-->
 - **Logique :**
   - /
 
@@ -41,11 +50,13 @@ Un compteur se trouvant à gauche des deux flêches permet de savoir la plage de
 ![table navigation](img/mocks/Table_nav.png)
 
 #### <u>🔍 Critères de validation :</u>
-<!-- SCHECK : 🔍  Critères de validation -->
+<!--checklist: "🔍 Critères de validation"-->
 - Un utilisateur peut consulter une table reprenant toutes les factures, chaque ligne de la table correspond à une facture.
 - Si aucune facture n'existe, l'utilisateur voit un message indiquant qu'aucune facture n'a été trouvée et ce à la place du contenu de la table.
-<!-- ECHECK -->
+<!--/checklist-->
 
+<!--/description-->
+<!--/us-->
 ---
 
 ### (FA03) Consulter le détail d'une facture
